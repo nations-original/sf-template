@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "88ef0e456554aabd8a9bb68bc3a470a3",
+    "content-hash": "470789ec6d2d4ca6a0c4fc8da350d77e",
     "packages": [
         {
             "name": "doctrine/dbal",
@@ -582,16 +582,16 @@
         },
         {
             "name": "nations-original/sf",
-            "version": "v4.3.0",
+            "version": "v4.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nations-original/sf.git",
-                "reference": "a40b5c71d2776351f409db1a7f2a0877d071cd01"
+                "reference": "d8916d3b8019fdcb33d810f26e593c1ecf8d0c15"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nations-original/sf/zipball/a40b5c71d2776351f409db1a7f2a0877d071cd01",
-                "reference": "a40b5c71d2776351f409db1a7f2a0877d071cd01",
+                "url": "https://api.github.com/repos/nations-original/sf/zipball/d8916d3b8019fdcb33d810f26e593c1ecf8d0c15",
+                "reference": "d8916d3b8019fdcb33d810f26e593c1ecf8d0c15",
                 "shasum": ""
             },
             "require": {
@@ -649,9 +649,9 @@
             "description": "A simple PHP framework for Nations Original.",
             "support": {
                 "issues": "https://github.com/nations-original/sf/issues",
-                "source": "https://github.com/nations-original/sf/tree/v4.3.0"
+                "source": "https://github.com/nations-original/sf/tree/v4.4.0"
             },
-            "time": "2026-11-13T00:56:16+00:00"
+            "time": "2026-12-14T14:52:55+00:00"
         },
         {
             "name": "nations-original/sf-cache",
